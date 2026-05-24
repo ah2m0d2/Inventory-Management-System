@@ -13,7 +13,9 @@ namespace Inventory_Management_System
     }
     internal class Supplier : ISupplier
     {
-
-
+        private int SupplierId;
+        private string SupplierName;
+        private int ContactNumber;
+        
     }
 }
