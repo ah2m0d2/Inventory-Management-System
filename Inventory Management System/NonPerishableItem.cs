@@ -44,7 +44,7 @@ namespace Inventory_Management_System
                 Console.WriteLine("Status OK");
                 Console.ResetColor();
             }
-            //Console.WriteLine($"[NON-PERISHABLE ITEM] {ItemN}: RESTOCK - Low stock: {QuantityInS}, Reorder Level: {ReorderL}");
+          
             
            
         }

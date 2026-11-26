@@ -23,7 +23,7 @@ namespace Inventory_Management_System
         public InventoryItem() { }
         public InventoryItem(int ItemId, string ItemName, int QuantityInStock, decimal UnitPrice, int ReorderLevel)
         {
-            //ItemI, ItemN etc.. are not practical in terms of naming, but I'll leave them like that for now 
+            
             ItemI = ItemId;
             ItemN = ItemName;
             QuantityInS = QuantityInStock;
@@ -35,17 +35,17 @@ namespace Inventory_Management_System
         public int ItemI
         {
             get {  return ItemId; }
-            set {  if (value > 0) ItemId = value; else { Console.WriteLine("Error in Item ID."); }}
+            set {  if (value > 0) ItemId = value; else { throw new ArgumentException("Item ID must be greater than zero."); }}
         }
 
         public string ItemN
         {
             get { return ItemName; }
             set
-            {
+            { 
                 if (string.IsNullOrWhiteSpace(value))
                 {
-                    ItemName = "Item";
+                    ItemName = "Item"; 
                 }
                 else { ItemName = value; }
             }
@@ -60,7 +60,7 @@ namespace Inventory_Management_System
         public decimal UnitP
         {
             get { return UnitPrice; }
-            set { if (value > 0) UnitPrice = value; else { Console.WriteLine("Error in unit price."); } } //I think the validation here doesn't work, it just sets it to 0 if unit price is negative
+            set { if (value > 0) UnitPrice = value; else { throw new ArgumentException("Unit price must be greater than zero."); } } 
         }
 
         public int ReorderL
