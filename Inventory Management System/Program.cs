@@ -10,6 +10,8 @@ using System.Net.Security;
 using System.ComponentModel.Design;
 using System.Xml.Serialization;
 using System.Diagnostics; 
+// This is a student project
+
 // Mandatory Requirements
 // Must apply OOP principles: 
 // Classes and Objects
